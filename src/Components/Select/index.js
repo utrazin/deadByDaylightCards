@@ -8,6 +8,7 @@ const Select = (props) => {
         onChange={event => props.toChanged(event.target.value)}
         required={props.required}
         value={props.value}
+        disabled={props.disabled}
       >
         <option value="">Selecionar</option>
         {

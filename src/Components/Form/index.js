@@ -22,6 +22,7 @@ const Form = (props) => {
   const [image, setImage] = useState('');
   const [category, setCategory] = useState('');
   const [type, setType] = useState('');
+  const [isDisabled, setIsDisabled] = useState(true);
 
   const onSubmit = (event) => {
     event.preventDefault();
@@ -68,6 +69,7 @@ const Form = (props) => {
           toChanged={value => {
             setType(value);
             setCategory('');
+            setIsDisabled(false)
           }}
           required={true}
           label="Tipo do Personagem"
@@ -77,6 +79,7 @@ const Form = (props) => {
           value={category}
           toChanged={value => setCategory(value)}
           required={true}
+          disabled={isDisabled}
           label="Categoria"
           itens={
             type === "Killer" ?
