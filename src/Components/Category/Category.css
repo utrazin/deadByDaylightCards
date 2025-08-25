@@ -1,0 +1,19 @@
+.category {
+  text-align: center;
+  padding: 32px;
+}
+
+.category h3 {
+  font-size: 32px;
+  border-bottom: 4px solid;
+  display: inline-block;
+  padding-bottom: 8px;
+  color: #ececec;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.category .characters {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+}

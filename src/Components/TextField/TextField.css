@@ -1,0 +1,29 @@
+.text-field {
+  margin: 24px 0;
+  width: 500px;
+  max-width: 60vw;
+}
+
+.text-field label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 24px;
+  font-weight: 500;
+  color: #E0E0E0;
+}
+
+.text-field input {
+  background-color: #616161;
+  box-shadow: 10px 10px 30px rgba(0, 0, 0, 0.06);
+  width: 100%;
+  border: none;
+  font-size: 24px;
+  padding: 24px;
+  box-sizing: border-box;
+  border-radius: 10px;
+  color: #E0E0E0;
+}
+
+.text-field input::placeholder {
+  color: #ececec;
+}

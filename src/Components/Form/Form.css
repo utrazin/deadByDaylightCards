@@ -1,0 +1,18 @@
+.form {
+  display: flex;
+  justify-content: center;
+  margin: 80px 0;
+}
+
+.form h2 {
+  text-align: center;
+  color: #E0E0E0;
+}
+
+.form form {
+  width: auto;
+  background-color: #424242;
+  border-radius: 20px;
+  padding: 36px 64px;
+  box-shadow: 8px 8px 16px rgba(0, 0, 0, 0.08);
+}

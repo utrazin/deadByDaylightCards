@@ -1,0 +1,43 @@
+.select label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 24px;
+  font-weight: 500;
+  color: #E0E0E0;
+}
+
+.select {
+  width: 500px;
+  max-width: 60vw;
+}
+
+.select select {
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+
+  background-color: #616161;
+  background-image: url("data:image/svg+xml;utf8,<svg fill='white' height='24' viewBox='0 0 24 24' width='24' xmlns='http://www.w3.org/2000/svg'><path d='M7 10l5 5 5-5z'/></svg>");
+  background-repeat: no-repeat;
+  background-position: right 24px center;
+  background-size: 20px;
+
+  box-shadow: 10px 10px 30px rgba(0, 0, 0, 0.06);
+  width: 100%;
+  border: none;
+  font-size: 24px;
+  padding: 24px;
+  box-sizing: border-box;
+  border-radius: 10px;
+  margin-bottom: 24px;
+  color: #E0E0E0;
+}
+
+.select select option[value=""] {
+  display: none;
+}
+
+.select select option {
+  background-color: #616161;
+  color: #E0E0E0;
+}
